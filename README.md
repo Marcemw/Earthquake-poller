@@ -13,7 +13,7 @@ A resilient Python background polling service and FastAPI web application that c
 
 1. **Clone the repository and enter the project folder:**
    ```bash
-   git clone <YOUR-REPOSITORY-URL>
+   git clone <https://github.com/Marcemw/Earthquake-poller>
    cd EarthquakePoller
 Create and activate a virtual environment:
 
